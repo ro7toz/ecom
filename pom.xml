@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 
 <project xmlns="http://maven.apache.org/POM/4.0.0"
 	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -12,7 +12,7 @@
 	</parent>
 	<groupId>com.wok</groupId>
 	<artifactId>ecommerce-microservice-backend</artifactId>
-	<version>0.1.0</version>
+	<version>1.1.2</version>
 	<name>ecommerce-microservice-backend</name>
 	<description>Ecommerce backend implemented in Spring Boot and Spring Cloud!</description>
 	<packaging>pom</packaging>
@@ -202,15 +202,17 @@
 		<finalName>${project.artifactId}-v${project.version}</finalName>
 	</build>
 
-	<distributionManagement>
-		<repository>
-			<id>nexus-releases</id>
-			<url>${NEXUS_RELEASE_URL}</url>
-		</repository>
-		<snapshotRepository>
-			<id>nexus-snapshots</id>
-			<url>${NEXUS_SNAPSHOT_URL}</url>
-		</snapshotRepository>
-	</distributionManagement>
+	<profiles>
+		<profile>
+			<id>github</id>
+			<distributionManagement>
+				<repository>
+					<id>github</id>
+					<name>GitHub Packages</name>
+					<url>https://maven.pkg.github.com/nishthapunjani/ecom-microservices</url>
+				</repository>
+			</distributionManagement>
+		</profile>
+	</profiles>
 	
 </project>

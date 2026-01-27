@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: order-service
-        image: order-service:latest
+        image: ghcr.io/nishthapunjani/order-service:latest
         imagePullPolicy: IfNotPresent
         ports:
         - containerPort: 8701

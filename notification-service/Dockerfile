@@ -1,6 +1,6 @@
-FROM eclipse-temurin:17-jre-alpine
+﻿FROM public.ecr.aws/docker/library/eclipse-temurin:17-jre-alpine
 
-ARG PROJECT_VERSION=0.1.0
+ARG PROJECT_VERSION=1.1.2
 WORKDIR /app
 
 COPY notification-service/ .

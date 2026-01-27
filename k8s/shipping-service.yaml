@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: shipping-service
-        image: shipping-service:latest
+        image: ghcr.io/nishthapunjani/shipping-service:latest
         imagePullPolicy: IfNotPresent
         ports:
         - containerPort: 8082

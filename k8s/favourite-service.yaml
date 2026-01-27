@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: favourite-service
-        image: favourite-service:latest
+        image: ghcr.io/nishthapunjani/favourite-service:latest
         imagePullPolicy: IfNotPresent
         ports:
         - containerPort: 8083

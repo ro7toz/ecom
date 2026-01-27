@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: service-discovery
-        image: service-discovery:latest
+        image: ghcr.io/nishthapunjani/service-discovery:latest
         imagePullPolicy: IfNotPresent
         ports:
         - containerPort: 8761

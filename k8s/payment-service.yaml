@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: payment-service
-        image: payment-service:latest
+        image: ghcr.io/nishthapunjani/payment-service:latest
         imagePullPolicy: IfNotPresent
         ports:
         - containerPort: 8080

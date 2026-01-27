@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: proxy-client
-        image: proxy-client:latest
+        image: ghcr.io/nishthapunjani/proxy-client:latest
         imagePullPolicy: IfNotPresent
         ports:
         - containerPort: 8085

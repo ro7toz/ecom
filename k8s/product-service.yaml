@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: product-service
-        image: product-service:latest
+        image: ghcr.io/nishthapunjani/product-service:latest
         imagePullPolicy: IfNotPresent
         ports:
         - containerPort: 8710
